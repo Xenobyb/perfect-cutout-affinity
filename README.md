@@ -1,6 +1,6 @@
 # perfect-cutout-affinity
 
-Created by Tuah ([@GITHUB_USER](https://github.com/GITHUB_USER)). The manual Affinity technique builds on [VIDEO_TITLE](VIDEO_LINK) by CREATOR_NAME.
+Created by Tuah ([@Xenobyb](https://github.com/Xenobyb)). The manual Affinity technique builds on [How to Get PERFECT Cutouts in Affinity (NEW Feature!)](https://www.youtube.com/watch?v=zEwqlimPL8g) by IAMRENSI.
 
 ![Before and after: a photo cut out with clean edges, checked on white and black](examples/before-after.png)
 
@@ -13,14 +13,14 @@ perfect-cutout-affinity is a Claude skill for cutting a subject out of a photo f
 **Claude Code.** Install it as a plugin:
 
 ```bash
-claude plugin marketplace add GITHUB_USER/perfect-cutout-affinity
-claude plugin install perfect-cutout-affinity@GITHUB_USER
+claude plugin marketplace add Xenobyb/perfect-cutout-affinity
+claude plugin install perfect-cutout-affinity@Xenobyb
 ```
 
 Or copy it into your skills folder by hand:
 
 ```bash
-git clone https://github.com/GITHUB_USER/perfect-cutout-affinity
+git clone https://github.com/Xenobyb/perfect-cutout-affinity
 mkdir -p ~/.claude/skills && cp -r perfect-cutout-affinity/skills/perfect-cutout-affinity ~/.claude/skills/
 ```
 
@@ -59,7 +59,7 @@ Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fad
 
 ## Credits
 
-- Manual Affinity technique (Path A) inspired by [VIDEO_TITLE](VIDEO_LINK) by CREATOR_NAME.
+- Manual Affinity technique (Path A) inspired by [How to Get PERFECT Cutouts in Affinity (NEW Feature!)](https://www.youtube.com/watch?v=zEwqlimPL8g) by IAMRENSI.
 - Background removal: [rembg](https://github.com/danielgatis/rembg) (MIT).
 - Matting and colour decontamination: [pymatting](https://github.com/pymatting/pymatting) (MIT).
 - Scripted pipeline (Path B), the hidden-limb workflow (Path C) and the skill itself: Tuah.
