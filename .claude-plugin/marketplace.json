@@ -1,0 +1,12 @@
+{
+  "name": "GITHUB_USER",
+  "description": "Claude skills by Tuah",
+  "owner": { "name": "Tuah" },
+  "plugins": [
+    {
+      "name": "perfect-cutout-affinity",
+      "source": "./",
+      "description": "Clean subject cut-outs for Affinity: no colour fringing, no clipped hands, ready for any background"
+    }
+  ]
+}
