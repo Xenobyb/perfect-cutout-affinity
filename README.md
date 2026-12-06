@@ -66,4 +66,4 @@ Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fad
 
 ## License
 
-[CC BY 4.0](LICENSE). Use it, change it and share it, including commercially, as long as you credit Tuah and link back to this repository.
+[MIT](LICENSE). Use it, change it and share it, including commercially. Keep the copyright notice in copies.

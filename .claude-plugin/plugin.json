@@ -3,5 +3,5 @@
   "description": "Clean subject cut-outs for Affinity: no colour fringing, no clipped hands, ready for any background",
   "author": { "name": "Tuah", "url": "https://github.com/Xenobyb" },
   "homepage": "https://github.com/Xenobyb/perfect-cutout-affinity",
-  "license": "CC-BY-4.0"
+  "license": "MIT"
 }
