@@ -13,7 +13,7 @@ Both cut-outs in each comparison were made in Affinity from the same photo. "Wit
 - [Man in pink shirt](examples/comparison-man.jpg): the light halo around the hair is gone, and the books behind the tablet are removed.
 - [Woman in white shirt](examples/comparison-girl.jpg): flyaway hair against a bright background, the hardest case. The parts hidden by another person and by a laptop are cut honestly, not invented.
 
-Photo: Designed by [Magnific](https://www.magnific.com).
+Image from [Magnific](https://www.magnific.com). Designed by Magnific.
 
 ## Install
 
@@ -70,7 +70,7 @@ Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fad
 
 - Manual Affinity technique (Path A) inspired by [How to Get PERFECT Cutouts in Affinity (NEW Feature!)](https://www.youtube.com/watch?v=zEwqlimPL8g) by IAMRENSI.
 - Background removal: [rembg](https://github.com/danielgatis/rembg) (MIT).
-- Example photo: Designed by [Magnific](https://www.magnific.com).
+- Example image from [Magnific](https://www.magnific.com). Designed by Magnific.
 - Matting and colour decontamination: [pymatting](https://github.com/pymatting/pymatting) (MIT).
 - Scripted pipeline (Path B), the hidden-limb workflow (Path C) and the skill itself: Tuah.
 
