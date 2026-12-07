@@ -12,6 +12,8 @@ Pick the path that fits the situation:
 - **Path A** (below): the user works in Affinity by hand. Walk them through it.
 - **Path B**: Claude prepares the cut-out itself with a script, then places it in Affinity. Read [references/scripted-pipeline.md](references/scripted-pipeline.md).
 - **Path C**: part of the subject (a hand, arm or shoulder) is hidden in the source photo and has to be generated. Read [references/flow-completion.md](references/flow-completion.md).
+- **Path B+**: as Path B, with a portrait model, a hybrid edge (soft on hair, smooth on skin and clothes), a refine brush for hair gaps and a two-model QC sheet. Read [references/cutout-plus.md](references/cutout-plus.md).
+- **Path D**: place the cut-out on a background or build a poster. Read [references/compositing-poster.md](references/compositing-poster.md). On brand graphics keep skin natural and never colour-match it to the background.
 
 ## Path A: the user works in Affinity by hand (Affinity Photo 3 / Affinity by Canva)
 
@@ -36,5 +38,6 @@ Walk them through these steps in order.
 - No fragments of other people or objects.
 - Edges are soft but not blurry, and straight edges stay crisp.
 - The colour spill on the subject is fixed, or deliberately left.
+- Zoom-checked at 4x on a light and a dark background: no background showing through hair gaps, no jagged steps on smooth edges.
 - No holes inside the body, especially where a white or faded area meets a bottom fade.
 - If AI generated a part: finger count and shape look natural, the face and identity are unchanged, and the user knows the photo was AI-edited.
