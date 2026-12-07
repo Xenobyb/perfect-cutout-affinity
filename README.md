@@ -2,9 +2,18 @@
 
 Created by Tuah ([@Xenobyb](https://github.com/Xenobyb)). The manual Affinity technique builds on [How to Get PERFECT Cutouts in Affinity (NEW Feature!)](https://www.youtube.com/watch?v=zEwqlimPL8g) by IAMRENSI.
 
-![Before and after: a photo cut out with clean edges, checked on white and black](examples/before-after.png)
+![Original, without skill and with skill: the skill removes the light halo and blocky edges around the hair](examples/comparison-man.jpg)
 
 perfect-cutout-affinity is a Claude skill for cutting a subject out of a photo for Affinity, for posters, profile cut-outs and event graphics. Coloured halos come from the old background bleeding into the edges, so the skill never stops at a selection. It refines the edge, decontaminates the colours, checks the result on a white and a black matte, and keeps hands and hair complete.
+
+## Examples
+
+Both cut-outs in each comparison were made in Affinity from the same photo. "Without skill" uses only Affinity's Polygonal Lasso and a plain delete, with no Refine and no decontamination. "With skill" follows this skill.
+
+- [Man in pink shirt](examples/comparison-man.jpg): the light halo around the hair is gone, and the books behind the tablet are removed.
+- [Woman in white shirt](examples/comparison-girl.jpg): flyaway hair against a bright background, the hardest case. The parts hidden by another person and by a laptop are cut honestly, not invented.
+
+Photo: Designed by [Magnific](https://www.magnific.com).
 
 ## Install
 
@@ -61,6 +70,7 @@ Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fad
 
 - Manual Affinity technique (Path A) inspired by [How to Get PERFECT Cutouts in Affinity (NEW Feature!)](https://www.youtube.com/watch?v=zEwqlimPL8g) by IAMRENSI.
 - Background removal: [rembg](https://github.com/danielgatis/rembg) (MIT).
+- Example photo: Designed by [Magnific](https://www.magnific.com).
 - Matting and colour decontamination: [pymatting](https://github.com/pymatting/pymatting) (MIT).
 - Scripted pipeline (Path B), the hidden-limb workflow (Path C) and the skill itself: Tuah.
 
