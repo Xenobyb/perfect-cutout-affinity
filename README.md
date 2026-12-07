@@ -59,10 +59,22 @@ python skills/perfect-cutout-affinity/scripts/cutout.py photo.jpg cutout.png --r
 
 Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fade 0.2` to blend a waist-up crop, and `--upscale 2` for poster size.
 
+**Cut-out with QC, then a poster (optional, needs `scikit-image` too):**
+
+```bash
+python skills/perfect-cutout-affinity/scripts/cutout_plus.py photo.jpg --keep-point 320,140
+python skills/perfect-cutout-affinity/scripts/poster.py photo/cutout/photo_cutout.png poster.png \
+  --line1 "MEET THE" --line2 "SPEAKER" --bg "#1B1464" --accent "#CC2127"
+```
+
+`cutout_plus.py` writes a PNG, a WebP, white and black previews and a QC sheet (red = possibly missing, blue = possibly extra). `poster.py` checks WCAG contrast for every text line and the skin colour shift, and prints PASS or CHECK.
+
 ## What it does
 
 - **Path A, by hand.** Walks you through Affinity Photo 3 (or Affinity by Canva): Object Selection, Polygonal Lasso for straight edges, Refine, Decontaminate Colours, and an HSL fix for colour spill that decontamination cannot remove.
 - **Path B, scripted.** Claude cuts the subject out with rembg, refines the edge with closed-form matting, decontaminates the colours with pymatting, removes stray fragments, and places the result in an Affinity design.
+- **Path B+, scripted with QC.** A portrait model (birefnet-portrait, or Apple Vision on macOS), a hybrid edge that stays soft on hair and smooth on skin and clothes, a refine brush for background showing through hair gaps, erase polygons for attached people or objects, and a QC sheet where a second model flags what may be missing or extra.
+- **Path D, compositing and posters.** Places the cut-out on a photo background (tone match, light wrap, shadow, grain) or builds a 4:5 depth-text poster that keeps skin natural and joins the person to the design with backlight glow, halo and rim light, with WCAG contrast and skin-shift checks.
 - **Path C, hidden limbs.** When a hand or arm is hidden in the source photo, it says so honestly. With your approval, it completes the limb with an AI image model, then cuts it out again and fixes the artefacts that model leaves behind.
 - **Checklist.** No halo on white or black, complete hands and hair, no stray fragments, and an honest flag whenever part of a photo was AI-generated.
 
@@ -73,6 +85,7 @@ Add `--keep-point X,Y` on the subject's face to drop other people, `--bottom-fad
 - Example image from [Magnific](https://www.magnific.com). Designed by Magnific.
 - Matting and colour decontamination: [pymatting](https://github.com/pymatting/pymatting) (MIT).
 - Scripted pipeline (Path B), the hidden-limb workflow (Path C) and the skill itself: Tuah.
+- Path B+ (QC, hybrid edge, refine brush) and Path D (compositing and poster): [@Amry499](https://github.com/Amry499).
 
 ## License
 
